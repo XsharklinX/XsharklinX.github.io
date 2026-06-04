@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portafolio de David Bonilla, desarrollador de aplicaciones web y de escritorio." />
+    <meta name="theme-color" content="#07111f" />
+    <meta property="og:title" content="David Bonilla | Software Developer" />
+    <meta property="og:description" content="Productos digitales, aplicaciones de escritorio y herramientas construidas con criterio." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://xsharklinx.github.io/" />
+    <title>David Bonilla | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js" defer></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <div class="page-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Inicio">
+        <span class="brand-mark">DB</span>
+        <span>David Bonilla</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#work">Proyectos</a>
+        <a href="#about">Perfil</a>
+        <a href="#stack">Stack</a>
+        <a href="./cv.html">Currículum</a>
+        <a class="nav-cta" href="#contact">Hablemos <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Disponible para nuevas oportunidades</p>
+          <h1>Construyo software <em>útil</em>, claro y listo para crecer.</h1>
+          <p class="hero-text">
+            Soy David Bonilla, desarrollador enfocado en aplicaciones web y de escritorio.
+            Transformo problemas reales en productos digitales con una experiencia cuidada.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explorar proyectos <span>↓</span></a>
+            <a class="button button-secondary" href="./cv.html">Ver currículum <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>09</strong><span>repositorios públicos</span></div>
+            <div><strong>06</strong><span>productos activos</span></div>
+            <div><strong>∞</strong><span>curiosidad técnica</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Vista conceptual de productos desarrollados">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="code-window">
+            <div class="window-bar">
+              <span></span><span></span><span></span>
+              <small>product-thinking.ts</small>
+            </div>
+            <pre><code><b>const</b> developer = {
+  name: <i>"David Bonilla"</i>,
+  focus: [
+    <i>"Product design"</i>,
+    <i>"Web apps"</i>,
+    <i>"Desktop tools"</i>
+  ],
+  build: () => <mark>"ideas → products"</mark>
+};</code></pre>
+          </div>
+          <div class="floating-chip chip-top"><span>◈</span> React + TypeScript</div>
+          <div class="floating-chip chip-bottom"><span>⌘</span> Desktop apps</div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Tecnologías principales">
+        <div class="marquee-track">
+          <span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Rust</span><b>✦</b><span>Tauri</span><b>✦</b><span>Node.js</span><b>✦</b><span>Electron</span><b>✦</b><span>SQLite</span><b>✦</b><span>Prisma</span><b>✦</b>
+          <span>React</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Rust</span><b>✦</b><span>Tauri</span><b>✦</b><span>Node.js</span><b>✦</b><span>Electron</span><b>✦</b><span>SQLite</span><b>✦</b><span>Prisma</span><b>✦</b>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECTS ===================== -->
+      <section class="work section-shell" id="work">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 — Trabajo seleccionado</p>
+            <h2>Productos con intención.</h2>
+          </div>
+          <p>Herramientas que resuelven problemas reales: operar un negocio, guardar archivos en la nube, organizar el conocimiento digital y leer sin distracciones.</p>
+        </div>
+
+        <!-- ── Featured hero project ── -->
+        <article class="project-hero vendix reveal">
+          <div class="project-topline"><span>01 / Producto SaaS + Desktop</span><span>2026</span></div>
+          <div class="hero-layout">
+            <div class="project-art vendix-art" aria-hidden="true">
+              <div class="mock-shell">
+                <div class="mock-sidebar"><i></i><i></i><i></i><i></i></div>
+                <div class="mock-content">
+                  <div class="mock-header"></div>
+                  <div class="metric-row"><i></i><i></i><i></i></div>
+                  <div class="chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-text">
+                <p class="project-kicker">Gestión comercial</p>
+                <h3>Vendix</h3>
+                <p>POS, inventario, finanzas y CRM para pequeños negocios. Centraliza la operación diaria —ventas, caja, proveedores, nómina— en un solo flujo sin hojas de cálculo. Disponible como web app y como instalador de escritorio para Windows.</p>
+                <ul class="features-list">
+                  <li>Ventas, inventario y caja conectados en tiempo real desde un mismo punto de venta</li>
+                  <li>Reportes de flujo de caja, nómina y cuentas por cobrar integrados en el dashboard</li>
+                  <li>Funciona completamente offline como app Electron instalada en Windows</li>
+                </ul>
+              </div>
+              <div class="project-footer">
+                <div class="tags"><span>React</span><span>TypeScript</span><span>Express</span><span>Prisma</span><span>Electron</span></div>
+                <div class="project-links">
+                  <a href="https://xsharklinx.github.io/Vendix/" target="_blank" rel="noreferrer">Demo ↗</a>
+                  <a href="https://github.com/XsharklinX/Vendix" target="_blank" rel="noreferrer">Código ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Horizontal scroll track ── -->
+        <div class="track-section reveal">
+          <div class="track-header">
+            <p class="eyebrow" style="margin:0">Arrastra para explorar</p>
+            <div class="track-nav">
+              <button class="track-btn" id="track-prev" aria-label="Proyecto anterior">←</button>
+              <div class="track-dots" id="track-dots">
+                <button class="dot active" data-idx="0" aria-label="SharkDrive"></button>
+                <button class="dot" data-idx="1" aria-label="Hoard"></button>
+                <button class="dot" data-idx="2" aria-label="SharkReader"></button>
+                <button class="dot" data-idx="3" aria-label="AppSpawner"></button>
+                <button class="dot" data-idx="4" aria-label="Sharky"></button>
+              </div>
+              <button class="track-btn" id="track-next" aria-label="Proyecto siguiente">→</button>
+            </div>
+          </div>
+
+          <div class="projects-track" id="projects-track">
+
+            <!-- SharkDrive -->
+            <article class="project-card sharkdrive">
+              <div class="project-topline"><span>02 / Open source · Rust</span><span>2026</span></div>
+              <div class="project-art drive-art" aria-hidden="true">
+                <div class="folder folder-back"></div>
+                <div class="folder folder-front"><span>⌁</span></div>
+                <div class="secure-pill">SHA-256</div>
+              </div>
+              <div class="project-body">
+                <div class="project-text">
+                  <p class="project-kicker">Cloud storage personal</p>
+                  <h3>SharkDrive</h3>
+                  <p>Convierte Telegram en tu unidad privada de almacenamiento ilimitado. Sin servidores propios, sin cuotas mensuales.</p>
+                  <ul class="features-list">
+                    <li>Carga fragmentada de 512 KB con soporte de interrupciones y deduplicación SHA-256</li>
+                    <li>Carpetas virtuales sobre canales de Telegram con explorador completo de archivos</li>
+                    <li>Drag &amp; drop, selección múltiple y renombrado en línea desde la interfaz</li>
+                  </ul>
+                </div>
+                <div class="project-footer">
+                  <div class="tags"><span>Tauri</span><span>Rust</span><span>React</span></div>
+                  <div class="project-links">
+                    <a href="https://github.com/XsharklinX/SharkDrive" target="_blank" rel="noreferrer">Código ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Hoard -->
+            <article class="project-card hoard">
+              <div class="project-topline"><span>03 / Desktop + Extensión</span><span>2026</span></div>
+              <div class="project-art hoard-art" aria-hidden="true">
+                <div class="gem">◆</div>
+                <div class="mini-card mini-one"></div>
+                <div class="mini-card mini-two"></div>
+                <div class="mini-card mini-three"></div>
+              </div>
+              <div class="project-body">
+                <div class="project-text">
+                  <p class="project-kicker">Bóveda digital privada</p>
+                  <h3>Hoard</h3>
+                  <p>Tu biblioteca local de enlaces, notas, imágenes y snippets. Privado por diseño, sin nube obligatoria.</p>
+                  <ul class="features-list">
+                    <li>Extensión de navegador importa galerías enteras de Pinterest, Behance y Dribbble</li>
+                    <li>Búsqueda full-text con OCR sobre imágenes capturadas y guardadas localmente</li>
+                    <li>SQLite local cifrado — cero dependencia de servidores o servicios externos</li>
+                  </ul>
+                </div>
+                <div class="project-footer">
+                  <div class="tags"><span>Electron</span><span>React</span><span>SQLite</span></div>
+                  <div class="project-links">
+                    <a href="https://github.com/XsharklinX/Hoard" target="_blank" rel="noreferrer">Código ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- SharkReader -->
+            <article class="project-card sharkreader">
+              <div class="project-topline"><span>04 / Desktop app</span><span>2025</span></div>
+              <div class="project-art reader-art" aria-hidden="true">
+                <div class="open-book">
+                  <div class="book-page left-page">
+                    <i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                  <div class="book-spine"></div>
+                  <div class="book-page right-page">
+                    <i></i><i></i><i></i><i></i><i class="short"></i>
+                    <div class="page-bmark"></div>
+                  </div>
+                </div>
+                <div class="reading-bar"><div class="reading-fill"></div></div>
+                <div class="achiev-chip">⭐ 12 logros</div>
+              </div>
+              <div class="project-body">
+                <div class="project-text">
+                  <p class="project-kicker">Lector digital</p>
+                  <h3>SharkReader</h3>
+                  <p>App de escritorio para leer EPUB, PDF y MOBI con biblioteca completa, estadísticas y modo foco.</p>
+                  <ul class="features-list">
+                    <li>Biblioteca con detección de duplicados, búsqueda avanzada y progreso de lectura persistente</li>
+                    <li>Lector EPUB con pestañas, marcadores, notas personales y temas tipográficos</li>
+                    <li>Sistema de logros, estadísticas de sesión y modo foco por libro</li>
+                  </ul>
+                </div>
+                <div class="project-footer">
+                  <div class="tags"><span>Electron</span><span>React</span><span>Vite</span></div>
+                  <div class="project-links">
+                    <a href="https://github.com/XsharklinX/SharkReader" target="_blank" rel="noreferrer">Código ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- AppSpawner -->
+            <article class="project-card appspawner">
+              <div class="project-topline"><span>05 / Desktop utility</span><span>2025</span></div>
+              <div class="project-art spawner-art" aria-hidden="true">
+                <div class="desktop-icons">
+                  <div class="desk-icon" style="--ic:#36bff5">S</div>
+                  <div class="desk-icon" style="--ic:#bb91ff">G</div>
+                  <div class="desk-icon active-icon" style="--ic:#f472b6">N</div>
+                  <div class="desk-icon" style="--ic:#ffa96e">T</div>
+                  <div class="desk-icon" style="--ic:#4ade80">Y</div>
+                  <div class="desk-icon" style="--ic:#facc15">R</div>
+                </div>
+                <div class="spawn-window">
+                  <div class="sw-bar"><i></i><i></i><i></i><small>notion.so</small></div>
+                  <div class="sw-body"><b></b><b class="short"></b></div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-text">
+                  <p class="project-kicker">Gestor de apps web</p>
+                  <h3>AppSpawner</h3>
+                  <p>Convierte cualquier sitio web en una app de escritorio con su propio proceso, perfil e icono personalizado.</p>
+                  <ul class="features-list">
+                    <li>Site-Specific Browsers con aislamiento total de cookies, historial y permisos por app</li>
+                    <li>Iconos personalizados, atajos de teclado y posición de ventana guardada por sitio</li>
+                    <li>Panel central para gestionar, lanzar y reorganizar todas las apps de escritorio</li>
+                  </ul>
+                </div>
+                <div class="project-footer">
+                  <div class="tags"><span>Electron</span><span>React</span><span>Vite</span></div>
+                  <div class="project-links">
+                    <a href="https://github.com/XsharklinX/AppSpawner" target="_blank" rel="noreferrer">Código ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Sharky -->
+            <article class="project-card sharky-card">
+              <div class="project-topline"><span>06 / Desktop · PWA</span><span>2026</span></div>
+              <div class="project-art sharky-art" aria-hidden="true">
+                <svg class="trend-line" viewBox="0 0 240 100" fill="none" preserveAspectRatio="none">
+                  <path d="M0 85 C60 72 100 58 140 35 S200 12 240 4" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M0 85 C60 72 100 58 140 35 S200 12 240 4 L240 100 L0 100 Z" fill="rgba(74,222,128,.12)"/>
+                </svg>
+                <div class="sharky-chip">↑ +RD$12,450</div>
+                <div class="sharky-bars">
+                  <div class="sbar" style="--h:60%;--bc:#4ade80"></div>
+                  <div class="sbar" style="--h:80%;--bc:#4ade80"></div>
+                  <div class="sbar" style="--h:45%;--bc:#36bff5"></div>
+                  <div class="sbar" style="--h:90%;--bc:#4ade80"></div>
+                  <div class="sbar" style="--h:70%;--bc:#36bff5"></div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-text">
+                  <p class="project-kicker">Finanzas personales</p>
+                  <h3>$harky</h3>
+                  <p>Control financiero local-first para Windows. Cuentas, presupuestos, metas y reportes sin depender de ningún servidor.</p>
+                  <ul class="features-list">
+                    <li>Importa extractos bancarios dominicanos: BHD, Popular y BanReservas</li>
+                    <li>Presupuestos por categoría con alertas automáticas al superar el límite</li>
+                    <li>Reportes exportables a PDF y Excel, con backup cifrado local</li>
+                  </ul>
+                </div>
+                <div class="project-footer">
+                  <div class="tags"><span>React</span><span>Tauri</span><span>Rust</span></div>
+                  <div class="project-links">
+                    <a href="https://xsharklinx.github.io/Sharky-Coin/" target="_blank" rel="noreferrer">Demo ↗</a>
+                    <a href="https://github.com/XsharklinX/Sharky-Coin" target="_blank" rel="noreferrer">Código ↗</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ── More repos ── -->
+        <div class="more-work reveal">
+          <div class="more-work-heading">
+            <h3>Más repositorios</h3>
+            <a href="https://github.com/XsharklinX?tab=repositories" target="_blank" rel="noreferrer">Ver GitHub completo ↗</a>
+          </div>
+          <div class="repo-list" id="repo-list">
+            <p class="loading">Cargando repositorios públicos…</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section class="about section-shell" id="about">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 — Perfil</p>
+            <h2>Pienso en producto.<br />Construyo con detalle.</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">No se trata solo de escribir código. Se trata de entender el problema, reducir fricción y entregar una herramienta que alguien realmente quiera usar.</p>
+            <p>Mis proyectos exploran aplicaciones de escritorio, productos web y experiencias centradas en datos. Trabajo de extremo a extremo: desde la idea y la interfaz hasta la arquitectura, la persistencia y la publicación.</p>
+            <a class="text-link" href="./cv.html">Explorar mi currículum <span>↗</span></a>
+          </div>
+          <div class="principles reveal">
+            <div><span>01</span><h3>Claridad antes que ruido</h3><p>Interfaces que explican su propósito sin exigir esfuerzo innecesario al usuario.</p></div>
+            <div><span>02</span><h3>Producto completo</h3><p>Frontend, backend, escritorio, documentación y despliegue como partes de una misma entrega.</p></div>
+            <div><span>03</span><h3>Aprendizaje continuo</h3><p>Cada proyecto sirve para resolver algo real y elevar el estándar del siguiente.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== STACK ===================== -->
+      <section class="stack section-shell" id="stack">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">03 — Herramientas</p><h2>Stack técnico.</h2></div>
+          <p>Una combinación pragmática de tecnologías para crear productos web, aplicaciones de escritorio y servicios locales.</p>
+        </div>
+        <div class="stack-grid reveal">
+          <div><span>01</span><h3>Frontend</h3><p>React · TypeScript · JavaScript · Vite · Tailwind CSS</p></div>
+          <div><span>02</span><h3>Backend</h3><p>Node.js · Express · Prisma · SQLite · APIs REST</p></div>
+          <div><span>03</span><h3>Desktop</h3><p>Tauri · Rust · Electron · Integraciones de sistema</p></div>
+          <div><span>04</span><h3>Workflow</h3><p>Git · GitHub Pages · Documentación · Diseño iterativo</p></div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section class="contact section-shell" id="contact">
+        <div class="contact-card reveal">
+          <p class="eyebrow">04 — Contacto</p>
+          <h2>¿Tienes una idea que vale la pena construir?</h2>
+          <p>Estoy abierto a colaborar en productos digitales, aplicaciones de escritorio y herramientas que resuelvan problemas reales.</p>
+          <div class="contact-actions">
+            <a class="button button-light" href="https://github.com/XsharklinX" target="_blank" rel="noreferrer">Ver GitHub <span>↗</span></a>
+            <a class="button button-ghost hidden" id="email-link" href="#">Enviar un correo <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand" href="#top"><span class="brand-mark">DB</span><span>David Bonilla</span></a>
+      <p>Diseñado y construido con intención. <span id="year"></span></p>
+      <div>
+        <a href="https://github.com/XsharklinX" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="hidden" id="linkedin-link" href="#" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>
